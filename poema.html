@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Es otra pagina</title>
+
+    <!-- 
+        ========================================
+        PALETA DE COLORES MINIMALISTA
+        ========================================
+        Puedes cambiar los colores editando las
+        propiedades en la seccion de <style>.
+        Busca los comentarios que dicen "COLOR".
+    -->
+
+    <style>
+        /* 
+           -------------------------------
+           CONFIGURACION GENERAL DE COLORES
+           -------------------------------
+        */
+
+        :root {
+            /* COLOR: Fondo principal de la pagina */
+            --color-fondo: #F8F9FA;
+
+            /* COLOR: Color principal del texto */
+            --color-texto: #212529;
+
+            /* COLOR: Color de fondo de las estrofas del poema */
+            --color-fondo-tarjeta: #FFFFFF;
+
+            /* COLOR: Sombra suave de las tarjetas (puedes usar un gris con transparencia) */
+            --color-sombra: rgba(0, 0, 0, 0.05);
+
+            /* COLOR: Color secundario para subtitulos o detalles */
+            --color-secundario: #6C757D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: linear-gradient(to bottom, #FFFFFF, #FF9EB5);
+            background-attachment: fixed;
+            color: var(--color-texto);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* 
+           -------------------------------
+           SECCION: POEMA
+           -------------------------------
+        */
+        #poema {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 4rem 2rem;
+            gap: 2.5rem;
+        }
+
+        #poema h2 {
+            font-weight: 300;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .estrofa {
+            background-color: var(--color-fondo-tarjeta);
+            padding: 2rem 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px var(--color-sombra);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .verso {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--color-texto);
+            font-style: italic;
+        }
+
+        /* El ultimo verso de cada estrofa no necesita margen inferior */
+        .verso:last-child {
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 
+        ========================================
+        SECCION: POEMA
+        ========================================
+        Aqui estan las 3 estrofas. Cada estrofa tiene
+        4 versos (4 lineas). Edita el texto dentro de 
+        cada etiqueta <p class="verso"> para escribir tu poema.
+    -->
+    <section id="poema">
+        
+        <h2>Este poema lo hizo una IA</h2>
+
+        <!-- ESTROFA 1 -->
+        <article class="estrofa">
+            <!-- ESPACIO PARA ESCRIBIR: Verso 1 de la Estrofa 1 -->
+            <p class="verso">Los pasillos extrañan los pasos de ayer,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 2 de la Estrofa 1 -->
+            <p class="verso">las risas compartidas que el tiempo guardó,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 3 de la Estrofa 1 -->
+            <p class="verso">hoy miro las fotos de lo que fue un ser,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 4 de la Estrofa 1 -->
+            <p class="verso">y el eco del alma con fuerza vibró.</p>
+        </article>
+
+        <!-- ESTROFA 2 -->
+        <article class="estrofa">
+            <!-- ESPACIO PARA ESCRIBIR: Verso 1 de la Estrofa 2 -->
+            <p class="verso">Te fuiste muy lejos, cruzaste la mar,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 2 de la Estrofa 2 -->
+            <p class="verso">mi mejor amiga, buscando otro hogar,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 3 de la Estrofa 2 -->
+            <p class="verso">tu ausencia se siente en cada rincón,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 4 de la Estrofa 2 -->
+            <p class="verso">pero te llevo en mi corazón.</p>
+        </article>
+
+        <!-- ESTROFA 3 -->
+        <article class="estrofa">
+            <!-- ESPACIO PARA ESCRIBIR: Verso 1 de la Estrofa 3 -->
+            <p class="verso">El mapa nos cambia, la vida creció,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 2 de la Estrofa 3 -->
+            <p class="verso">distantes países nos van a separar,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 3 de la Estrofa 3 -->
+            <p class="verso">mas queda el recuerdo que nunca murió,</p>
+
+            <!-- ESPACIO PARA ESCRIBIR: Verso 4 de la Estrofa 3 -->
+            <p class="verso">de aquellos amigos que vuelvo a extrañar.</p>
+        </article>
+
+    </section>
+
+    <!-- 
+        ========================================
+        PIE DE PAGINA
+        ========================================
+    -->
+    <footer style="text-align: center; padding: 2rem; color: var(--color-secundario); font-size: 0.9rem;">
+        Creado por: <span>Alex</span> 
+    </footer>
+
+</body>
+</html>

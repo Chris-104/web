@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Es mi web </title>
+
+    <!-- 
+        ========================================
+        PALETA DE COLORES MINIMALISTA
+        ========================================
+        Puedes cambiar los colores editando las
+        propiedades en la seccion de <style>.
+        Busca los comentarios que dicen "COLOR".
+    -->
+
+    <style>
+        /* 
+           -------------------------------
+           CONFIGURACION GENERAL DE COLORES
+           -------------------------------
+        */
+
+        :root {
+            /* COLOR: Fondo principal de la pagina */
+            --color-fondo: #F8F9FA;
+
+            /* COLOR: Color principal del texto */
+            --color-texto: #212529;
+
+            /* COLOR: Color del boton (fondo) */
+            --color-boton: #343A40;
+
+            /* COLOR: Color del texto dentro del boton */
+            --color-boton-texto: #FFFFFF;
+
+            /* COLOR: Color del boton al pasar el mouse (hover) */
+            --color-boton-hover: #495057;
+
+            /* COLOR: Color secundario para subtitulos o detalles */
+            --color-secundario: #FF9FA;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: linear-gradient(to bottom, #FFFFFF, #FF9EB5);
+            background-attachment: fixed;
+            color: var(--color-texto);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* 
+           -------------------------------
+           SECCION: PAGINA PRINCIPAL (INICIO)
+           -------------------------------
+        */
+        #inicio {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        #inicio h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 300;
+        }
+
+        #inicio p {
+            font-size: 1.2rem;
+            color: var(--color-secundario);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .boton {
+            display: inline-block;
+            background-color: var(--color-boton);
+            color: var(--color-boton-texto);
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .boton:hover {
+            background-color: var(--color-boton-hover);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 
+        ========================================
+        SECCION: PAGINA PRINCIPAL
+        ========================================
+    -->
+    <section id="inicio">
+        
+        <!-- 
+            ESPACIO PARA ESCRIBIR:
+            Escribe aqui el titulo o mensaje principal
+            que quieres que aparezca en la pantalla de inicio.
+        -->
+        <h1><i>Holaaa</i></h1>
+        <h2>Esta es mi primera vez creando una web</h2>
+
+        <!-- 
+            ESPACIO PARA ESCRIBIR:
+            Escribe aqui las palabras que acompañaran 
+            tu titulo. Puede ser una frase, una dedicatoria 
+            o lo que tu quieras.
+        -->
+        <p>
+            Que honda, en verdad no se que escribir aqui pero bueno, segui con la web y espero que te 
+            guste, tene paciencia que es mi primera web y aun no le se mucho.
+            Tambien que la regaron me dieron dos dias de vacaciones eh hice esto.
+        </p>
+
+        <!-- 
+            Este boton te lleva a la pagina del poema.
+            Si quieres cambiar el texto del boton, edita 
+            lo que esta entre las etiquetas <a> y </a>.
+        -->
+        <a href="poema.html" class="boton">¿Quieres seguir viendo?</a>
+
+    </section>
+
+    <!-- 
+        ========================================
+        PIE DE PAGINA
+        ========================================
+    -->
+    <footer style="text-align: center; padding: 2rem; color: var(--color-secundario); font-size: 0.9rem;">
+        Creado por: <span>Alex</span>
+    </footer>
+
+</body>
+</html>
