@@ -95,6 +95,25 @@
         .verso:last-child {
             margin-bottom: 0;
         }
+
+        .boton {
+            display: inline-block;
+            background-color: var(--color-texto);
+            color: #FFFFFF;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            margin-top: 1rem;
+        }
+
+        .boton:hover {
+            background-color: #495057;
+        }
     </style>
 </head>
 <body>
@@ -155,6 +174,13 @@
             <!-- ESPACIO PARA ESCRIBIR: Verso 4 de la Estrofa 3 -->
             <p class="verso">de aquellos amigos que vuelvo a extrañar.</p>
         </article>
+
+        <!-- 
+            Este boton te regresa a la pagina principal.
+            Si quieres cambiar el texto del boton, edita 
+            lo que esta entre las etiquetas <a> y </a>.
+        -->
+        <a href="index.html" class="boton">Volver al inicio</a>
 
     </section>
 
